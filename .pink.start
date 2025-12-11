@@ -1,0 +1,2 @@
+export PINK=/user/terrinhl/Documents/MorphoGraph/Pinktmp
+export PATH=$PATH:$PINK/linux/bin:$PINK/scripts:$PINK/tcl

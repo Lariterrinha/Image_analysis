@@ -1,0 +1,4 @@
+seuil circuit.pgm 120 tmp1.pgm
+inverse tmp1.pgm tmp2.pgm
+skelcurv tmp2.pgm 0 8 tmp3.pgm
+surimp circuit.pgm tmp3.pgm circuit_skel.pgm

@@ -1,0 +1,8 @@
+./opening.sh PS4-Images/cell.pgm ESs/Cross3X3.pgm opeeening.pgm
+display PS4-Images/cell.pgm opeeening.pgm
+
+./closing.sh PS4-Images/cell.pgm ESs/Cross3X3.pgm closingg.pgm
+display PS4-Images/cell.pgm closingg.pgm
+
+./openClose.sh PS4-Images/cell.pgm ESs/Cross3X3.pgm openclose.pgm
+display PS4-Images/cell.pgm openclose.pgm
